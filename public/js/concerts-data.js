@@ -91,6 +91,20 @@ window.CONCERTS_DATA = {
         "title": "第140回定期演奏会＜静岡公演・浜松公演＞ラフマニノフの超絶と叙情、ドヴォルザークの光と生命力。"
       },
       {
+        "date": "23.02.2027",
+        "day": "mar.",
+        "dayNum": "23",
+        "venue": "Tokyo, Japon — サントリーホール 大ホール · Ouverture 14h00 · 15h00",
+        "title": "ROHM MUSIC FOUNDATION 30TH ANNIVERSARY PROJECT Vol.12 東京都交響楽団 プレミアム・コンサート in 東京"
+      },
+      {
+        "date": "27.02.2027",
+        "day": "sam.",
+        "dayNum": "27",
+        "venue": "Nagano, Japon — カノラホール 岡谷市文化ホール · Ouverture 14h15 · 15h00",
+        "title": "務川慧悟ピアノ・リサイタル"
+      },
+      {
         "date": "13.03.2027",
         "day": "sam.",
         "dayNum": "13",
@@ -112,6 +126,27 @@ window.CONCERTS_DATA = {
         "title": "THEATRE MAdo 開館記念事業 NHK交響楽団 丸亀特別公演"
       },
       {
+        "date": "03.04.2027",
+        "day": "sam.",
+        "dayNum": "03",
+        "venue": "Tokyo, Japon — 東京国際フォーラム ホールC · Ouverture 13h00 · 14h00",
+        "title": "東京21世紀管弦楽団 第17回定期演奏会"
+      },
+      {
+        "date": "17.04.2027",
+        "day": "sam.",
+        "dayNum": "17",
+        "venue": "Fukuoka, Japon — アクロス福岡シンフォニーホール · 15h00",
+        "title": "九州交響楽団 第447回定期演奏会 乗り越えた先に"
+      },
+      {
+        "date": "18.04.2027",
+        "day": "dim.",
+        "dayNum": "18",
+        "venue": "Kumamoto, Japon — 熊本・市民会館シアーズホーム夢ホール大ホール · 15h00",
+        "title": "九州交響楽団 熊本特別演奏会"
+      },
+      {
         "date": "21.04.2027",
         "day": "mer.",
         "dayNum": "21",
@@ -131,6 +166,27 @@ window.CONCERTS_DATA = {
         "dayNum": "25",
         "venue": "Osaka, Japon — 住友生命いずみホール · Ouverture 13h15 · 14h00",
         "title": "上野耕平 × 務川慧悟 デュオ・リサイタル"
+      },
+      {
+        "date": "13.05.2027",
+        "day": "jeu.",
+        "dayNum": "13",
+        "venue": "Nagano, Japon — 八ヶ岳高原音楽堂 · Ouverture 14h30 · 15h00",
+        "title": "務川慧悟ピアノ・リサイタル"
+      },
+      {
+        "date": "27.05.2027",
+        "day": "jeu.",
+        "dayNum": "27",
+        "venue": "Niigata, Japon — カーブドッチワイナリー · 17h00",
+        "title": "務川慧悟 ピアノリサイタル in CAVE D’OCCI"
+      },
+      {
+        "date": "28.05.2027",
+        "day": "ven.",
+        "dayNum": "28",
+        "venue": "Niigata, Japon — カーブドッチワイナリー · 14h00",
+        "title": "務川慧悟 ピアノリサイタル in CAVE D’OCCI"
       }
     ],
     "past": [
@@ -868,6 +924,20 @@ window.CONCERTS_DATA = {
         "title": "第140回定期演奏会＜静岡公演・浜松公演＞ラフマニノフの超絶と叙情、ドヴォルザークの光と生命力。"
       },
       {
+        "date": "23.02.2027",
+        "day": "Tue",
+        "dayNum": "23",
+        "venue": "Tokyo, Japan — サントリーホール 大ホール · Doors 14h00 · 15h00",
+        "title": "ROHM MUSIC FOUNDATION 30TH ANNIVERSARY PROJECT Vol.12 東京都交響楽団 プレミアム・コンサート in 東京"
+      },
+      {
+        "date": "27.02.2027",
+        "day": "Sat",
+        "dayNum": "27",
+        "venue": "Nagano, Japan — カノラホール 岡谷市文化ホール · Doors 14h15 · 15h00",
+        "title": "務川慧悟ピアノ・リサイタル"
+      },
+      {
         "date": "13.03.2027",
         "day": "Sat",
         "dayNum": "13",
@@ -889,6 +959,27 @@ window.CONCERTS_DATA = {
         "title": "THEATRE MAdo 開館記念事業 NHK交響楽団 丸亀特別公演"
       },
       {
+        "date": "03.04.2027",
+        "day": "Sat",
+        "dayNum": "03",
+        "venue": "Tokyo, Japan — 東京国際フォーラム ホールC · Doors 13h00 · 14h00",
+        "title": "東京21世紀管弦楽団 第17回定期演奏会"
+      },
+      {
+        "date": "17.04.2027",
+        "day": "Sat",
+        "dayNum": "17",
+        "venue": "Fukuoka, Japan — アクロス福岡シンフォニーホール · 15h00",
+        "title": "九州交響楽団 第447回定期演奏会 乗り越えた先に"
+      },
+      {
+        "date": "18.04.2027",
+        "day": "Sun",
+        "dayNum": "18",
+        "venue": "Kumamoto, Japan — 熊本・市民会館シアーズホーム夢ホール大ホール · 15h00",
+        "title": "九州交響楽団 熊本特別演奏会"
+      },
+      {
         "date": "21.04.2027",
         "day": "Wed",
         "dayNum": "21",
@@ -908,6 +999,27 @@ window.CONCERTS_DATA = {
         "dayNum": "25",
         "venue": "Osaka, Japan — 住友生命いずみホール · Doors 13h15 · 14h00",
         "title": "上野耕平 × 務川慧悟 デュオ・リサイタル"
+      },
+      {
+        "date": "13.05.2027",
+        "day": "Thu",
+        "dayNum": "13",
+        "venue": "Nagano, Japan — 八ヶ岳高原音楽堂 · Doors 14h30 · 15h00",
+        "title": "務川慧悟ピアノ・リサイタル"
+      },
+      {
+        "date": "27.05.2027",
+        "day": "Thu",
+        "dayNum": "27",
+        "venue": "Niigata, Japan — カーブドッチワイナリー · 17h00",
+        "title": "務川慧悟 ピアノリサイタル in CAVE D’OCCI"
+      },
+      {
+        "date": "28.05.2027",
+        "day": "Fri",
+        "dayNum": "28",
+        "venue": "Niigata, Japan — カーブドッチワイナリー · 14h00",
+        "title": "務川慧悟 ピアノリサイタル in CAVE D’OCCI"
       }
     ],
     "past": [
