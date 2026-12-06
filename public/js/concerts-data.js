@@ -5,13 +5,6 @@ window.CONCERTS_DATA = {
   "fr": {
     "upcoming": [
       {
-        "date": "06.12.2026",
-        "day": "dim.",
-        "dayNum": "06",
-        "venue": "Fukuoka, Japon — Orinasu Yame (Yame Civic Hall) — Harmony Hall · Ouverture 13h15 · 14h00",
-        "title": "Keigo Mukawa — Récital de piano"
-      },
-      {
         "date": "12.12.2026",
         "day": "sam.",
         "dayNum": "12",
@@ -190,6 +183,13 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "06.12.2026",
+        "day": "dim.",
+        "dayNum": "06",
+        "venue": "Fukuoka, Japon — Orinasu Yame (Yame Civic Hall) — Harmony Hall · Ouverture 13h15 · 14h00",
+        "title": "Keigo Mukawa — Récital de piano"
+      },
       {
         "date": "28.11.2026",
         "day": "sam.",
@@ -672,15 +672,15 @@ window.CONCERTS_DATA = {
         "date": "05.10.2025",
         "day": "dim.",
         "dayNum": "05",
-        "venue": "Kanagawa, Japon — Yokohama Minato Mirai Hall — Grande salle · Ouverture 18:00 · 18:40",
-        "title": "STAND UP! CLASSIC 2025 in Yokohama — Gershwin meets Ravel"
+        "venue": "Kanagawa, Japon — Yokohama Minato Mirai Hall — Grande salle · Ouverture 14:00 · 14:40",
+        "title": "STAND UP! CLASSIC 2025 in Yokohama — Keigo Mukawa ALL CHOPIN"
       },
       {
         "date": "05.10.2025",
         "day": "dim.",
         "dayNum": "05",
-        "venue": "Kanagawa, Japon — Yokohama Minato Mirai Hall — Grande salle · Ouverture 14:00 · 14:40",
-        "title": "STAND UP! CLASSIC 2025 in Yokohama — Keigo Mukawa ALL CHOPIN"
+        "venue": "Kanagawa, Japon — Yokohama Minato Mirai Hall — Grande salle · Ouverture 18:00 · 18:40",
+        "title": "STAND UP! CLASSIC 2025 in Yokohama — Gershwin meets Ravel"
       },
       {
         "date": "04.10.2025",
@@ -837,13 +837,6 @@ window.CONCERTS_DATA = {
   },
   "en": {
     "upcoming": [
-      {
-        "date": "06.12.2026",
-        "day": "Sun",
-        "dayNum": "06",
-        "venue": "Fukuoka, Japan — Orinasu Yame (Yame Civic Hall) — Harmony Hall · Doors 13:15 · 14:00",
-        "title": "Keigo Mukawa — Piano Recital"
-      },
       {
         "date": "12.12.2026",
         "day": "Sat",
@@ -1023,6 +1016,13 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "06.12.2026",
+        "day": "Sun",
+        "dayNum": "06",
+        "venue": "Fukuoka, Japan — Orinasu Yame (Yame Civic Hall) — Harmony Hall · Doors 13:15 · 14:00",
+        "title": "Keigo Mukawa — Piano Recital"
+      },
       {
         "date": "28.11.2026",
         "day": "Sat",
@@ -1505,15 +1505,15 @@ window.CONCERTS_DATA = {
         "date": "05.10.2025",
         "day": "Sun",
         "dayNum": "05",
-        "venue": "Kanagawa, Japan — Yokohama Minato Mirai Hall — Main Hall · Doors 18:00 · 18:40",
-        "title": "STAND UP! CLASSIC 2025 in Yokohama — Gershwin meets Ravel"
+        "venue": "Kanagawa, Japan — Yokohama Minato Mirai Hall — Main Hall · Doors 14:00 · 14:40",
+        "title": "STAND UP! CLASSIC 2025 in Yokohama — Keigo Mukawa ALL CHOPIN"
       },
       {
         "date": "05.10.2025",
         "day": "Sun",
         "dayNum": "05",
-        "venue": "Kanagawa, Japan — Yokohama Minato Mirai Hall — Main Hall · Doors 14:00 · 14:40",
-        "title": "STAND UP! CLASSIC 2025 in Yokohama — Keigo Mukawa ALL CHOPIN"
+        "venue": "Kanagawa, Japan — Yokohama Minato Mirai Hall — Main Hall · Doors 18:00 · 18:40",
+        "title": "STAND UP! CLASSIC 2025 in Yokohama — Gershwin meets Ravel"
       },
       {
         "date": "04.10.2025",
