@@ -5,14 +5,6 @@ window.CONCERTS_DATA = {
   "fr": {
     "upcoming": [
       {
-        "date": "12.12.2026",
-        "day": "sam.",
-        "dayNum": "12",
-        "venue": "Hiroshima, Japon — Riedenrose (Fukuyama Arts & Culture Hall) · Ouverture 13:30 · 14:00",
-        "title": "Keigo Mukawa — Récital de piano",
-        "soldOut": true
-      },
-      {
         "date": "13.12.2026",
         "day": "dim.",
         "dayNum": "13",
@@ -184,6 +176,14 @@ window.CONCERTS_DATA = {
     ],
     "past": [
       {
+        "date": "12.12.2026",
+        "day": "sam.",
+        "dayNum": "12",
+        "venue": "Hiroshima, Japon — Riedenrose (Fukuyama Arts & Culture Hall) · Ouverture 13:30 · 14:00",
+        "title": "Keigo Mukawa — Récital de piano",
+        "soldOut": true
+      },
+      {
         "date": "06.12.2026",
         "day": "dim.",
         "dayNum": "06",
@@ -224,16 +224,16 @@ window.CONCERTS_DATA = {
         "date": "15.11.2026",
         "day": "dim.",
         "dayNum": "15",
-        "venue": "Aichi, Japon — Shirakawa Hall · Ouverture 12h30 · 13h00",
-        "title": "Keigo Mukawa — Concert spécial : 60 minutes pour ceux qui étudient le piano (exclusivité Nagoya)"
+        "venue": "Aichi, Japon — Shirakawa Hall · Ouverture 15h15 · 16h00",
+        "title": "Keigo Mukawa — Concert spécial : Récital de piano 2026",
+        "soldOut": true
       },
       {
         "date": "15.11.2026",
         "day": "dim.",
         "dayNum": "15",
-        "venue": "Aichi, Japon — Shirakawa Hall · Ouverture 15h15 · 16h00",
-        "title": "Keigo Mukawa — Concert spécial : Récital de piano 2026",
-        "soldOut": true
+        "venue": "Aichi, Japon — Shirakawa Hall · Ouverture 12h30 · 13h00",
+        "title": "Keigo Mukawa — Concert spécial : 60 minutes pour ceux qui étudient le piano (exclusivité Nagoya)"
       },
       {
         "date": "13.11.2026",
@@ -838,14 +838,6 @@ window.CONCERTS_DATA = {
   "en": {
     "upcoming": [
       {
-        "date": "12.12.2026",
-        "day": "Sat",
-        "dayNum": "12",
-        "venue": "Hiroshima, Japan — Riedenrose (Fukuyama Arts & Culture Hall) · Doors 13:30 · 14:00",
-        "title": "Keigo Mukawa — Piano recital",
-        "soldOut": true
-      },
-      {
         "date": "13.12.2026",
         "day": "Sun",
         "dayNum": "13",
@@ -1017,6 +1009,14 @@ window.CONCERTS_DATA = {
     ],
     "past": [
       {
+        "date": "12.12.2026",
+        "day": "Sat",
+        "dayNum": "12",
+        "venue": "Hiroshima, Japan — Riedenrose (Fukuyama Arts & Culture Hall) · Doors 13:30 · 14:00",
+        "title": "Keigo Mukawa — Piano recital",
+        "soldOut": true
+      },
+      {
         "date": "06.12.2026",
         "day": "Sun",
         "dayNum": "06",
@@ -1057,16 +1057,16 @@ window.CONCERTS_DATA = {
         "date": "15.11.2026",
         "day": "Sun",
         "dayNum": "15",
-        "venue": "Aichi, Japan — Shirakawa Hall · Doors 12:30 · 13:00",
-        "title": "Keigo Mukawa — Special Concert: 60 Minutes for Piano Learners (Nagoya Exclusive)"
+        "venue": "Aichi, Japan — Shirakawa Hall · Doors 15:15 · 16:00",
+        "title": "Keigo Mukawa — Special Concert: Piano Recital 2026",
+        "soldOut": true
       },
       {
         "date": "15.11.2026",
         "day": "Sun",
         "dayNum": "15",
-        "venue": "Aichi, Japan — Shirakawa Hall · Doors 15:15 · 16:00",
-        "title": "Keigo Mukawa — Special Concert: Piano Recital 2026",
-        "soldOut": true
+        "venue": "Aichi, Japan — Shirakawa Hall · Doors 12:30 · 13:00",
+        "title": "Keigo Mukawa — Special Concert: 60 Minutes for Piano Learners (Nagoya Exclusive)"
       },
       {
         "date": "13.11.2026",
