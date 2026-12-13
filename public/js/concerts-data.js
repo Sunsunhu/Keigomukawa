@@ -5,13 +5,6 @@ window.CONCERTS_DATA = {
   "fr": {
     "upcoming": [
       {
-        "date": "13.12.2026",
-        "day": "dim.",
-        "dayNum": "13",
-        "venue": "Ehime, Japon — 愛媛県県民文化会館 サブホール · Ouverture 13h30 · 14h00",
-        "title": "愛媛県県民文化会館開館40周年 えひめプライムコンサートVol.5 務川慧悟 ピアノ・リサイタル"
-      },
-      {
         "date": "16.12.2026",
         "day": "mer.",
         "dayNum": "16",
@@ -175,6 +168,13 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "13.12.2026",
+        "day": "dim.",
+        "dayNum": "13",
+        "venue": "Ehime, Japon — 愛媛県県民文化会館 サブホール · Ouverture 13h30 · 14h00",
+        "title": "愛媛県県民文化会館開館40周年 えひめプライムコンサートVol.5 務川慧悟 ピアノ・リサイタル"
+      },
       {
         "date": "12.12.2026",
         "day": "sam.",
@@ -838,13 +838,6 @@ window.CONCERTS_DATA = {
   "en": {
     "upcoming": [
       {
-        "date": "13.12.2026",
-        "day": "Sun",
-        "dayNum": "13",
-        "venue": "Ehime, Japan — 愛媛県県民文化会館 サブホール · Doors 13h30 · 14h00",
-        "title": "愛媛県県民文化会館開館40周年 えひめプライムコンサートVol.5 務川慧悟 ピアノ・リサイタル"
-      },
-      {
         "date": "16.12.2026",
         "day": "Wed",
         "dayNum": "16",
@@ -1008,6 +1001,13 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "13.12.2026",
+        "day": "Sun",
+        "dayNum": "13",
+        "venue": "Ehime, Japan — 愛媛県県民文化会館 サブホール · Doors 13h30 · 14h00",
+        "title": "愛媛県県民文化会館開館40周年 えひめプライムコンサートVol.5 務川慧悟 ピアノ・リサイタル"
+      },
       {
         "date": "12.12.2026",
         "day": "Sat",
