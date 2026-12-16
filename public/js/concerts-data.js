@@ -5,14 +5,6 @@ window.CONCERTS_DATA = {
   "fr": {
     "upcoming": [
       {
-        "date": "16.12.2026",
-        "day": "mer.",
-        "dayNum": "16",
-        "venue": "Kanagawa, Japon — Muza Kawasaki Symphony Hall · 19:00",
-        "title": "Keigo Mukawa — Récital de piano",
-        "soldOut": true
-      },
-      {
         "date": "19.12.2026",
         "day": "sam.",
         "dayNum": "19",
@@ -168,6 +160,14 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "16.12.2026",
+        "day": "mer.",
+        "dayNum": "16",
+        "venue": "Kanagawa, Japon — Muza Kawasaki Symphony Hall · 19:00",
+        "title": "Keigo Mukawa — Récital de piano",
+        "soldOut": true
+      },
       {
         "date": "13.12.2026",
         "day": "dim.",
@@ -838,14 +838,6 @@ window.CONCERTS_DATA = {
   "en": {
     "upcoming": [
       {
-        "date": "16.12.2026",
-        "day": "Wed",
-        "dayNum": "16",
-        "venue": "Kanagawa, Japan — Muza Kawasaki Symphony Hall · 19:00",
-        "title": "Keigo Mukawa — Piano recital",
-        "soldOut": true
-      },
-      {
         "date": "19.12.2026",
         "day": "Sat",
         "dayNum": "19",
@@ -1001,6 +993,14 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "16.12.2026",
+        "day": "Wed",
+        "dayNum": "16",
+        "venue": "Kanagawa, Japan — Muza Kawasaki Symphony Hall · 19:00",
+        "title": "Keigo Mukawa — Piano recital",
+        "soldOut": true
+      },
       {
         "date": "13.12.2026",
         "day": "Sun",
