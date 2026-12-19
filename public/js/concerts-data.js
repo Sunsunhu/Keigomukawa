@@ -5,13 +5,6 @@ window.CONCERTS_DATA = {
   "fr": {
     "upcoming": [
       {
-        "date": "19.12.2026",
-        "day": "sam.",
-        "dayNum": "19",
-        "venue": "Kagawa, Japon — Rexxam Hall (Kagawa Prefectural Hall) · Ouverture 13:30 · 14:00",
-        "title": "Keigo Mukawa — Récital de piano"
-      },
-      {
         "date": "31.12.2026",
         "day": "jeu.",
         "dayNum": "31",
@@ -160,6 +153,13 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "19.12.2026",
+        "day": "sam.",
+        "dayNum": "19",
+        "venue": "Kagawa, Japon — Rexxam Hall (Kagawa Prefectural Hall) · Ouverture 13:30 · 14:00",
+        "title": "Keigo Mukawa — Récital de piano"
+      },
       {
         "date": "16.12.2026",
         "day": "mer.",
@@ -838,13 +838,6 @@ window.CONCERTS_DATA = {
   "en": {
     "upcoming": [
       {
-        "date": "19.12.2026",
-        "day": "Sat",
-        "dayNum": "19",
-        "venue": "Kagawa, Japan — Rexxam Hall (Kagawa Prefectural Hall) · Doors 13:30 · 14:00",
-        "title": "Keigo Mukawa — Piano recital"
-      },
-      {
         "date": "31.12.2026",
         "day": "Thu",
         "dayNum": "31",
@@ -993,6 +986,13 @@ window.CONCERTS_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "19.12.2026",
+        "day": "Sat",
+        "dayNum": "19",
+        "venue": "Kagawa, Japan — Rexxam Hall (Kagawa Prefectural Hall) · Doors 13:30 · 14:00",
+        "title": "Keigo Mukawa — Piano recital"
+      },
       {
         "date": "16.12.2026",
         "day": "Wed",
